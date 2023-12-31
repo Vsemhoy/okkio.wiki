@@ -1,2 +1,2 @@
 The customer sidebar test 
-<Linked Page>
+<https://github.com/Vsemhoy/okkio.wiki.git>
